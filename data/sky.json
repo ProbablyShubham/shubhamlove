@@ -1,0 +1,62 @@
+{
+  "phl": {
+    "name": "Philadelphia",
+    "date": "2026-12-06",
+    "date_label": "Evening of 6 Dec 2026",
+    "rows": [
+      {
+        "k": "Sunset",
+        "v": "16:35"
+      },
+      {
+        "k": "Mars",
+        "v": "Rises 22:39 in the east"
+      },
+      {
+        "k": "Jupiter",
+        "v": "Rises 22:06 in the east"
+      },
+      {
+        "k": "Saturn",
+        "v": "High in the south-west at 9 pm, sets 01:35"
+      },
+      {
+        "k": "Moon",
+        "v": "Waning crescent, 4% lit, rises 06:04"
+      }
+    ],
+    "summary": "Saturn high in the south-west at 9 pm, sets 01:35. Moon 4% lit (waning crescent).",
+    "upcoming": "New moon on 8 Dec"
+  },
+  "del": {
+    "name": "New Delhi",
+    "date": "2026-12-06",
+    "date_label": "Evening of 6 Dec 2026",
+    "rows": [
+      {
+        "k": "Sunset",
+        "v": "17:24"
+      },
+      {
+        "k": "Mars",
+        "v": "Rises 23:16 in the east"
+      },
+      {
+        "k": "Jupiter",
+        "v": "Rises 22:44 in the east"
+      },
+      {
+        "k": "Saturn",
+        "v": "High in the south-west at 9 pm, sets 01:56"
+      },
+      {
+        "k": "Moon",
+        "v": "Waning crescent, 5% lit, rises 05:26"
+      }
+    ],
+    "summary": "Saturn high in the south-west at 9 pm, sets 01:56. Moon 5% lit (waning crescent).",
+    "upcoming": "New moon on 9 Dec"
+  },
+  "source": "Computed with PyEphem",
+  "fetched": "2026-12-06T18:11:39+00:00"
+}

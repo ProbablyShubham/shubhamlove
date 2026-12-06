@@ -7,17 +7,24 @@ A single-page static portfolio hosted on GitHub Pages.
 - `index.html` — semantic page content and SEO metadata
 - `css/site.css` — layout, typography, responsive design, and visual system
 - `js/climate.js` — live N2O, air-quality, and climate-model interactions
-- `js/main.js` — navigation, persistent research-index rail, latest-writing card, and the hidden surname easter egg
+- `js/main.js` — navigation, India VCM live map, writing list, CRAN count, tonight's sky, and the hidden surname easter egg
+- `images/` — portrait and photography (resized for the web)
 - `data/n2o.json` — cached NOAA Global Monitoring Laboratory N2O data
-- `data/latest-post.json` — cached latest post from haevyre.com
+- `data/latest-post.json` — cached latest three posts from haevyre.com
+- `data/cran.json` — total CRAN downloads for NUETON and PlateVision
+- `data/sky.json` — tonight's sky over Philadelphia and New Delhi
 - `scripts/update_data.py` — server-side data refresh used by GitHub Actions
-- `.github/workflows/main.yml` — scheduled data refresh workflow
+- `.github/workflows/main.yml` — scheduled data refresh workflow (installs `ephem`)
 
 No framework or build step is required. GitHub Pages can serve the repository root directly.
 
 ## Interface notes
 
-The portfolio intentionally avoids a large decorative SVG or chemistry modal. On desktop, a quiet fixed **Research index** rail tracks the active section and mirrors the live NOAA N₂O value while the Observatory is in view. On smaller screens the rail disappears and the normal navigation remains.
+Two typefaces carry the page: Newsreader for headings and Inter for everything else. IBM Plex Mono is used only for live numbers. The layout collapses to one column at 760px, and the sticky header becomes static on phones so it never covers content.
+
+The hero has a **Today's readings** panel (N₂O, tonight's sky over Philadelphia, latest essay). All values have static fallbacks in the HTML, so the page is complete without JavaScript and for search engines.
+
+The India VCM Explorer card embeds indiavcm.com in an iframe that is only created when a visitor presses **Show live map**. On touch screens a "Tap to use the map" layer sits over it, so swiping still scrolls the page.
 
 The only hidden easter egg is the surname in the hero: it looks like ordinary text, but clicking it draws a small heart.
 
@@ -25,10 +32,18 @@ The only hidden easter egg is the surname in the hero: it looks like ordinary te
 
 ### Atmospheric N2O
 
-The site does **not** call NOAA from visitors' browsers. GitHub Actions downloads NOAA's globally averaged marine-surface monthly N2O record and stores a compact local JSON copy. The workflow runs daily but only creates a commit when the source data actually changes.
+The site does **not** call NOAA from visitors' browsers. GitHub Actions downloads NOAA's globally averaged marine-surface monthly N2O record and stores a compact local JSON copy. The workflow runs daily but only creates a commit when the data actually changes (the `fetched` timestamp alone does not count).
 
 Source: NOAA GML, Trends in Atmospheric Nitrous Oxide  
 DOI: `10.15138/P8XG-AA10`
+
+### Tonight's sky
+
+`scripts/update_data.py` computes sunset, visible planets, and the Moon's phase for the evening in Philadelphia and New Delhi with PyEphem (no API key, no download). The Action runs at 07:17 UTC, which is early morning in Philadelphia and afternoon in New Delhi, so both cities show the coming evening.
+
+### CRAN downloads
+
+Total downloads for NUETON and PlateVision come from the cranlogs API (RStudio CRAN mirror, no key).
 
 ### Two-city atmosphere
 

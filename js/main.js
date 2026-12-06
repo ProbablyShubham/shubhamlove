@@ -2,103 +2,152 @@ import { initClimate } from "./climate.js";
 
 initClimate();
 
-document.getElementById("year").textContent=new Date().getFullYear();
-
-const navToggle=document.querySelector(".nav-toggle");
-const nav=document.getElementById("site-nav");
-navToggle?.addEventListener("click",()=>{
-  const open=nav.classList.toggle("open");
-  navToggle.setAttribute("aria-expanded",String(open));
-});
-nav?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
-  nav.classList.remove("open");
-  navToggle?.setAttribute("aria-expanded","false");
-}));
-
-const railData={
-  top:{number:"00",title:"Overview",note:"Climate · agriculture · carbon markets"},
-  work:{number:"01",title:"Selected work",note:"Research · maps · tools"},
-  path:{number:"02",title:"Path",note:"Biotechnology → environmental policy"},
-  observatory:{number:"03",title:"Observatory",note:"A few live instruments"},
-  notes:{number:"04",title:"Notes",note:"Climate · energy · food security"},
-  elsewhere:{number:"05",title:"Elsewhere",note:"Astronomy · wildlife · first projects"},
-  contact:{number:"06",title:"Contact",note:"Research · policy · maps · nitrogen"}
+const $ = id => document.getElementById(id);
+const getJSON = async path => {
+  const res = await fetch(path, { cache: "no-cache" });
+  if (!res.ok) throw new Error(`${path} ${res.status}`);
+  return res.json();
 };
-const railNumber=document.getElementById("rail-number");
-const railTitle=document.getElementById("rail-title");
-const railNote=document.getElementById("rail-note");
-const railLive=document.getElementById("rail-live");
-const railN2O=document.getElementById("rail-n2o");
+const shortDate = (iso, month = "short") =>
+  new Date(iso).toLocaleDateString("en-GB", { day: "2-digit", month, year: "numeric", timeZone: "UTC" });
 
-function updateRail(id){
-  const data=railData[id]||railData.top;
-  if(railNumber)railNumber.textContent=data.number;
-  if(railTitle)railTitle.textContent=data.title;
-  if(railNote)railNote.textContent=data.note;
-  if(railLive)railLive.hidden=id!=="observatory";
-}
+$("year").textContent = new Date().getFullYear();
 
-const sections=[...document.querySelectorAll("[data-section]")];
-const navLinks=[...document.querySelectorAll(".site-nav a")];
-const navObserver=new IntersectionObserver(entries=>{
-  const visible=entries
-    .filter(e=>e.isIntersecting)
-    .sort((a,b)=>Math.abs(a.boundingClientRect.top-innerHeight*.35)-Math.abs(b.boundingClientRect.top-innerHeight*.35));
-  if(!visible[0])return;
-  const id=visible[0].target.id;
-  document.body.dataset.activeSection=id;
-  updateRail(id);
-  navLinks.forEach(a=>a.classList.toggle("active",a.getAttribute("href")===`#${id}`));
-},{rootMargin:"-28% 0px -62% 0px",threshold:0});
-sections.forEach(s=>navObserver.observe(s));
-updateRail("top");
+/* Active nav link */
+const navLinks = [...document.querySelectorAll(".site-nav a")];
+const sections = navLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+const navObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === `#${e.target.id}`));
+  });
+}, { rootMargin: "-40% 0px -55% 0px" });
+sections.forEach(s => navObserver.observe(s));
 
-function syncRailN2O(){
-  const source=document.getElementById("n2o-value");
-  if(railN2O&&source&&source.textContent.trim())railN2O.textContent=source.textContent.trim();
-}
-const n2oValue=document.getElementById("n2o-value");
-if(n2oValue){
-  syncRailN2O();
-  new MutationObserver(syncRailN2O).observe(n2oValue,{childList:true,characterData:true,subtree:true});
-}
-
-function heartAt(x,y){
-  const ns="http://www.w3.org/2000/svg";
-  const svg=document.createElementNS(ns,"svg");
+/* Easter egg: click the surname */
+function heartAt(x, y) {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
   svg.classList.add("heart-burst");
-  svg.setAttribute("viewBox","-30 -20 60 60");
-  svg.style.left=`${x}px`;
-  svg.style.top=`${y}px`;
-  const p=document.createElementNS(ns,"path");
-  p.setAttribute("d","M0,-2 C-7,-12 -22,-9 -22,3 C-22,14 -9,21 0,29 C9,21 22,14 22,3 C22,-9 7,-12 0,-2 Z");
+  svg.setAttribute("viewBox", "-30 -20 60 60");
+  svg.style.left = `${x}px`;
+  svg.style.top = `${y}px`;
+  const p = document.createElementNS(ns, "path");
+  p.setAttribute("d", "M0,-2 C-7,-12 -22,-9 -22,3 C-22,14 -9,21 0,29 C9,21 22,14 22,3 C22,-9 7,-12 0,-2 Z");
   svg.appendChild(p);
   document.body.appendChild(svg);
-  const len=p.getTotalLength();
-  p.style.strokeDasharray=len;
-  p.style.strokeDashoffset=len;
-  p.style.transition="stroke-dashoffset .8s cubic-bezier(.5,0,.2,1)";
-  requestAnimationFrame(()=>p.style.strokeDashoffset=0);
-  setTimeout(()=>{
-    svg.style.transition="opacity .4s";
-    svg.style.opacity=0;
-    setTimeout(()=>svg.remove(),420);
-  },1100);
+  const len = p.getTotalLength();
+  p.style.strokeDasharray = len;
+  p.style.strokeDashoffset = len;
+  p.style.transition = "stroke-dashoffset .8s cubic-bezier(.5,0,.2,1)";
+  requestAnimationFrame(() => (p.style.strokeDashoffset = 0));
+  setTimeout(() => {
+    svg.style.transition = "opacity .4s";
+    svg.style.opacity = 0;
+    setTimeout(() => svg.remove(), 420);
+  }, 1100);
 }
-document.querySelector(".surname")?.addEventListener("click",e=>heartAt(e.clientX,e.clientY));
+document.querySelector(".surname")?.addEventListener("click", e => heartAt(e.clientX, e.clientY));
 
-async function loadLatest(){
-  try{
-    const res=await fetch("data/latest-post.json",{cache:"no-cache"});
-    if(!res.ok)return;
-    const data=await res.json();
-    if(!data.title||!data.link)return;
-    const a=document.getElementById("latest-link");
-    a.textContent=data.title;
-    a.href=data.link;
-    if(data.date){
-      document.getElementById("latest-date").textContent=new Date(data.date).toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"});
+/* India VCM live map: loads only when opened */
+const vcmToggle = $("vcm-toggle");
+const vcmPanel = $("vcm-panel");
+const coarsePointer = window.matchMedia("(pointer: coarse)").matches;
+vcmToggle?.addEventListener("click", () => {
+  const open = vcmToggle.getAttribute("aria-expanded") !== "true";
+  vcmToggle.setAttribute("aria-expanded", String(open));
+  $("vcm-toggle-label").textContent = open ? "Hide live map" : "Show live map";
+  vcmPanel.hidden = !open;
+  if (open && !vcmPanel.querySelector("iframe")) {
+    const frame = document.createElement("iframe");
+    frame.src = "https://indiavcm.com/";
+    frame.title = "India VCM Explorer, live";
+    frame.loading = "lazy";
+    frame.referrerPolicy = "no-referrer-when-downgrade";
+    vcmPanel.appendChild(frame);
+    // On touch screens, a swipe over the map should keep scrolling the page.
+    // A tap on the shield hands control to the map.
+    if (coarsePointer) {
+      const shield = document.createElement("button");
+      shield.type = "button";
+      shield.className = "vcm-shield";
+      shield.innerHTML = "<span>Tap to use the map</span>";
+      shield.addEventListener("click", () => shield.remove());
+      vcmPanel.appendChild(shield);
     }
-  }catch(_){/* static fallback remains */}
+  }
+});
+
+/* Latest writing */
+async function loadPosts() {
+  try {
+    const data = await getJSON("data/latest-post.json");
+    const posts = (Array.isArray(data.posts) && data.posts.length ? data.posts : [data]).filter(p => p.title && p.link);
+    if (!posts.length) return;
+    const latest = posts[0];
+    const hero = $("hero-post");
+    hero.textContent = latest.title;
+    hero.href = latest.link;
+    if (latest.date) $("hero-post-date").textContent = shortDate(latest.date).replace(/^0/, "");
+
+    if (posts.length >= 2) {
+      const list = $("posts");
+      list.replaceChildren(...posts.map(p => {
+        const a = document.createElement("a");
+        a.className = "post";
+        a.href = p.link;
+        a.rel = "noopener";
+        const t = document.createElement("time");
+        t.textContent = p.date ? shortDate(p.date) : "";
+        const s = document.createElement("span");
+        s.className = "post-title";
+        s.textContent = p.title;
+        const arrow = document.createElement("span");
+        arrow.className = "post-arrow";
+        arrow.setAttribute("aria-hidden", "true");
+        arrow.textContent = "↗";
+        a.append(t, s, arrow);
+        return a;
+      }));
+    }
+  } catch (_) { /* static fallback stays */ }
 }
-loadLatest();
+
+/* CRAN downloads */
+async function loadCran() {
+  try {
+    const data = await getJSON("data/cran.json");
+    if (Number.isFinite(data.total)) $("cran-total").textContent = data.total.toLocaleString("en-US");
+  } catch (_) { /* static fallback stays */ }
+}
+
+/* Tonight's sky */
+let sky = null;
+function renderSky(key) {
+  if (!sky?.[key]) return;
+  const c = sky[key];
+  $("sky-place").textContent = `${c.name} · ${c.date_label}`;
+  $("sky-upcoming").textContent = c.upcoming || "";
+  $("sky-rows").replaceChildren(...c.rows.map(r => {
+    const d = document.createElement("div");
+    const dt = document.createElement("dt");
+    dt.textContent = r.k;
+    const dd = document.createElement("dd");
+    dd.textContent = r.v;
+    d.append(dt, dd);
+    return d;
+  }));
+  document.querySelectorAll("[data-sky-city]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.skyCity === key)));
+}
+async function loadSky() {
+  try {
+    sky = await getJSON("data/sky.json");
+    renderSky("phl");
+    if (sky.phl?.summary) $("hero-sky").textContent = sky.phl.summary;
+  } catch (_) { /* static fallback stays */ }
+}
+document.querySelectorAll("[data-sky-city]").forEach(b => b.addEventListener("click", () => renderSky(b.dataset.skyCity)));
+
+loadPosts();
+loadCran();
+loadSky();

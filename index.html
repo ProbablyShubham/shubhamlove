@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://shubhamlove.com/">
   <meta name="author" content="Shubham Love">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#f4f1e8">
+  <meta name="theme-color" content="#f7f5ef">
 
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Shubham Love">
@@ -43,6 +43,7 @@
     "givenName": "Shubham",
     "familyName": "Love",
     "url": "https://shubhamlove.com/",
+    "image": "https://shubhamlove.com/images/shubham-love.jpg",
     "email": "mailto:shubham@alumni.upenn.edu",
     "jobTitle": "Research and Policy Associate",
     "description": "Environmental policy researcher working on nitrous oxide, agriculture and carbon markets. Trained in biotechnology.",
@@ -66,274 +67,316 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" id="site-header">
-    <a class="brand" href="#top" aria-label="Shubham Love — home">
-      <span class="brand-mark">SL</span>
-      <span class="brand-meta">Environmental policy<br>Philadelphia / New Delhi</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Index</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-      <a href="#work">Work</a>
-      <a href="#path">Path</a>
-      <a href="#observatory">Observatory</a>
-      <a href="#notes">Notes</a>
-      <a href="#elsewhere">Elsewhere</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top">Shubham Love</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#path">Path</a>
+        <a href="#observatory">Observatory</a>
+        <a href="#notes">Writing</a>
+        <a href="#elsewhere">Elsewhere</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <aside class="research-rail" id="research-rail" aria-hidden="true">
-    <div class="rail-rule"></div>
-    <p class="rail-kicker">Research index</p>
-    <div class="rail-current">
-      <span class="rail-number" id="rail-number">00</span>
-      <strong id="rail-title">Overview</strong>
-    </div>
-    <p class="rail-note" id="rail-note">Climate · agriculture · carbon markets</p>
-    <div class="rail-live" id="rail-live" hidden>
-      <span>Atmospheric N₂O</span>
-      <div><strong id="rail-n2o">—</strong><small> ppb</small></div>
-      <em>NOAA GML</em>
-    </div>
-    <div class="rail-coord"><span>39.95° N</span><span>75.16° W</span></div>
-  </aside>
-
   <main id="main">
-    <section class="hero section-shell" id="top" data-section="top">
-      <div class="hero-copy">
-        <p class="kicker">Research · policy · tools</p>
-        <h1>Shubham <span class="surname">Love</span></h1>
-        <p class="hero-lede">Environmental policy researcher working across climate, agriculture and carbon markets.</p>
-        <div class="hero-status">
-          <p><span class="label">Currently</span><span>Research &amp; Policy Associate · IGSD</span></p>
-          <p><span class="label">Focus</span><span><span>N₂O</span> · nitrogen · carbon markets · geospatial research</span></p>
-        </div>
-      </div>
+    <!-- Hero -->
+    <section class="section hero" id="top">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-kicker">
+              <img class="portrait" src="images/shubham-love-240.jpg" width="96" height="96" alt="Portrait of Shubham Love">
+              <p class="kicker">Research · Policy · Tools</p>
+            </div>
+            <h1>Shubham <span class="surname">Love</span></h1>
+            <p class="hero-lede">Environmental policy researcher working across climate, agriculture and carbon markets.</p>
+            <dl class="hero-status">
+              <div><dt>Currently</dt><dd>Research &amp; Policy Associate · IGSD</dd></div>
+              <div><dt>Focus</dt><dd>N₂O · Nitrogen · Carbon markets · Geospatial research</dd></div>
+            </dl>
+            <div class="hero-buttons">
+              <a class="btn btn-solid" href="mailto:shubham@alumni.upenn.edu">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email
+              </a>
+              <a class="btn btn-outline" href="https://www.linkedin.com/in/shubhamlove/" rel="me noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn
+              </a>
+            </div>
+          </div>
 
-      <div class="hero-foot">
-        <span>New Delhi → Philadelphia</span>
-        <span>Biotechnology → environmental policy</span>
-        <a href="#work">Selected work ↓</a>
+          <aside class="readings" aria-label="Today's readings">
+            <div class="readings-head"><p>Today's readings</p><span>Updated daily</span></div>
+            <div class="reading">
+              <p class="reading-label">Atmospheric N₂O</p>
+              <p class="reading-value"><span data-n2o-value>340.02</span> <small>ppb</small></p>
+              <p class="reading-note"><span data-n2o-month>August 2026</span> · NOAA global monthly mean</p>
+            </div>
+            <div class="reading">
+              <p class="reading-label">Tonight over Philadelphia</p>
+              <p class="reading-text" id="hero-sky">Saturn high in the south-west at 9 pm, sets 01:35. Moon 4% lit (waning crescent).</p>
+            </div>
+            <div class="reading">
+              <p class="reading-label">Latest essay · <span id="hero-post-date">4 Oct 2026</span></p>
+              <a class="reading-post" id="hero-post" href="https://haevyre.com/2026/10/04/decarbonisation-is-a-dependency-swap-india-should-price-it/" rel="noopener">Decarbonisation Is a Dependency Swap. India Should Price It.</a>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero-foot">
+          <span>New Delhi → Philadelphia</span>
+          <span>Biotechnology → environmental policy</span>
+          <a href="#work">Selected work ↓</a>
+        </div>
       </div>
     </section>
 
-    <section class="section section-shell" id="work" data-section="work">
-      <header class="section-intro">
-        <p class="section-number">01 / Selected work</p>
-        <h2>Research is most useful when it can leave the document.</h2>
-        <p>I work across policy research, spatial analysis and small tools that make dense questions easier to inspect.</p>
-      </header>
+    <!-- Work -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="intro">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2>Research is most useful when it can leave the document.</h2>
+          </div>
+          <p>I work across policy research, spatial analysis and small tools that make dense questions easier to inspect.</p>
+        </header>
 
-      <div class="work-list">
-        <article class="work-item featured">
-          <div class="work-index">01</div>
-          <div class="work-main">
-            <p class="work-type">Dashboard · carbon markets</p>
-            <h3>India VCM Explorer</h3>
-            <p>An interactive geospatial market-intelligence platform for India’s voluntary carbon market: projects, methodologies and issuance, on a map.</p>
-          </div>
-          <div class="work-side">
-            <div class="micro-stats" aria-label="Project attributes">
-              <span>India-wide</span><span>Geospatial</span><span>Live</span>
+        <article class="card feature">
+          <div class="feature-row">
+            <div>
+              <p class="card-type">Dashboard · Carbon markets</p>
+              <h3>India VCM Explorer</h3>
+              <p>An interactive geospatial market-intelligence platform for India’s voluntary carbon market: projects, methodologies and issuance, on a map.</p>
             </div>
-            <a class="arrow-link" href="https://indiavcm.com" rel="noopener">Explore project <span>↗</span></a>
+            <div class="feature-actions">
+              <button class="btn btn-solid" id="vcm-toggle" type="button" aria-expanded="false" aria-controls="vcm-panel">
+                <span id="vcm-toggle-label">Show live map</span>
+                <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <a class="text-link" href="https://indiavcm.com" rel="noopener">Open in new tab ↗</a>
+            </div>
           </div>
+          <div class="vcm-panel" id="vcm-panel" hidden></div>
         </article>
 
-        <article class="work-item">
-          <div class="work-index">02</div>
-          <div class="work-main">
-            <p class="work-type">Research · nitrogen</p>
+        <div class="grid-3 cards">
+          <article class="card">
+            <p class="card-type">Research · Nitrogen</p>
             <h3>Harnessing Carbon Markets to Promote Sustainable Nitrogen Management in Indian Agriculture</h3>
             <p>Master’s capstone at the University of Pennsylvania, connecting nitrogen management, nitrous oxide mitigation and carbon-market design.</p>
-          </div>
-          <div class="work-side">
-            <div class="micro-stats"><span>N₂O</span><span>Agriculture</span><span>Policy</span></div>
-            <a class="arrow-link" href="https://repository.upenn.edu/handle/20.500.14332/62583" rel="noopener">Penn Scholarly Commons <span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="work-item">
-          <div class="work-index">03</div>
-          <div class="work-main">
-            <p class="work-type">Working paper · research agenda</p>
+            <a class="text-link" href="https://repository.upenn.edu/handle/20.500.14332/62583" rel="noopener">Penn Scholarly Commons ↗</a>
+          </article>
+          <article class="card">
+            <p class="card-type">Working paper · Research agenda</p>
             <h3>The Energy–Agriculture Nexus</h3>
             <p>A multi-year research and policy agenda from the Kleinman Center for Energy Policy, organized around the two-way relationship between energy and agriculture.</p>
-          </div>
-          <div class="work-side">
-            <div class="micro-stats"><span>Energy</span><span>Agriculture</span><span>Agenda</span></div>
-            <a class="arrow-link" href="https://kleinmanenergy.upenn.edu/research/publications/the-energy-agriculture-nexus-a-multi-year-research-and-policy-agenda/" rel="noopener">Read paper <span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="work-item">
-          <div class="work-index">04</div>
-          <div class="work-main">
-            <p class="work-type">Open-source software · R</p>
+            <a class="text-link" href="https://kleinmanenergy.upenn.edu/research/publications/the-energy-agriculture-nexus-a-multi-year-research-and-policy-agenda/" rel="noopener">Read paper ↗</a>
+          </article>
+          <article class="card">
+            <p class="card-type">Open-source software · R</p>
             <h3>NUETON + PlateVision</h3>
             <p>Two CRAN packages: one for nitrogen-use-efficiency parameters and one for automated qPCR analysis with visual quality control.</p>
-          </div>
-          <div class="work-side">
-            <div class="big-stat"><strong>10k+</strong><span>combined downloads</span></div>
-            <div class="link-pair"><a href="https://cran.r-project.org/web/packages/NUETON/index.html" rel="noopener">NUETON ↗</a><a href="https://cran.r-project.org/web/packages/PlateVision/index.html" rel="noopener">PlateVision ↗</a></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section section-shell path-section" id="path" data-section="path">
-      <header class="section-intro narrow">
-        <p class="section-number">02 / Path</p>
-        <h2>From the bench to the policy side of the same problems.</h2>
-        <p>I trained in biotechnology in New Delhi, then moved to Philadelphia for environmental policy. The methods changed more than the questions did.</p>
-      </header>
-
-      <div class="path-grid">
-        <div class="path-column">
-          <p class="path-label">Appointments</p>
-          <ol class="timeline">
-            <li><time>2026—</time><div><h3>Institute for Governance and Sustainable Development (IGSD)</h3><p>Research &amp; Policy Associate · India Program</p></div></li>
-            <li><time>2025—26</time><div><h3>Kleinman Center for Energy Policy</h3><p>Research Assistant · Goldsmith Sustainable Agriculture Fund</p></div></li>
-            <li><time>2025</time><div><h3>University of Pennsylvania</h3><p>Teaching Assistant · ENVS 5100 Proseminar</p></div></li>
-            <li><time>2025</time><div><h3>Institute for Governance and Sustainable Development (IGSD)</h3><p>Consultant · Washington, DC</p></div></li>
-            <li><time>2022—23</time><div><h3>TERI · NIPGR · University of Delhi</h3><p>Research stints during the undergraduate years</p></div></li>
-          </ol>
-        </div>
-
-        <div class="path-column">
-          <p class="path-label">Education</p>
-          <ol class="timeline">
-            <li><time>2024—26</time><div><h3>University of Pennsylvania</h3><p>Master of Environmental Studies · Environmental Policy</p></div></li>
-            <li><time>2020—24</time><div><h3>University School of Biotechnology, GGSIPU</h3><p>BTech Biotechnology · functional genomics capstone in rice under nitrate and salinity stress</p></div></li>
-            <li><time>2024</time><div><h3>Delhi → Philadelphia</h3><p>One flight and a change of field.</p></div></li>
-          </ol>
+            <p class="stat"><strong id="cran-total">12,769</strong> <span>downloads · live from CRAN logs</span></p>
+            <div class="link-pair">
+              <a class="text-link" href="https://cran.r-project.org/web/packages/NUETON/index.html" rel="noopener">NUETON ↗</a>
+              <a class="text-link" href="https://cran.r-project.org/web/packages/PlateVision/index.html" rel="noopener">PlateVision ↗</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section observatory" id="observatory" data-section="observatory">
-      <div class="section-shell">
-        <header class="section-intro observatory-intro">
-          <p class="section-number">03 / Observatory</p>
-          <h2>A few live instruments.</h2>
+    <!-- Path -->
+    <section class="section" id="path">
+      <div class="wrap">
+        <header class="intro">
+          <div>
+            <p class="eyebrow">Path</p>
+            <h2>From the bench to the policy side of the same problems.</h2>
+          </div>
+          <p>I trained in biotechnology in New Delhi, then moved to Philadelphia for environmental policy. The methods changed more than the questions did.</p>
+        </header>
+
+        <div class="grid-2 path-grid">
+          <div>
+            <p class="col-label">Appointments</p>
+            <ol class="timeline">
+              <li><time>2026—</time><div><h3>Institute for Governance and Sustainable Development (IGSD)</h3><p>Research &amp; Policy Associate · India Program</p></div></li>
+              <li><time>2025—26</time><div><h3>Kleinman Center for Energy Policy</h3><p>Research Assistant · Goldsmith Sustainable Agriculture Fund</p></div></li>
+              <li><time>2025</time><div><h3>University of Pennsylvania</h3><p>Teaching Assistant · ENVS 5100 Proseminar</p></div></li>
+              <li><time>2025</time><div><h3>Institute for Governance and Sustainable Development (IGSD)</h3><p>Consultant · Washington, DC</p></div></li>
+              <li><time>2022—23</time><div><h3>TERI · NIPGR · University of Delhi</h3><p>Research stints during the undergraduate years</p></div></li>
+            </ol>
+          </div>
+          <div>
+            <p class="col-label">Education</p>
+            <ol class="timeline">
+              <li><time>2024—26</time><div><h3>University of Pennsylvania</h3><p>Master of Environmental Studies · Environmental Policy</p></div></li>
+              <li><time>2020—24</time><div><h3>University School of Biotechnology, GGSIPU</h3><p>BTech Biotechnology · functional genomics capstone in rice under nitrate and salinity stress</p></div></li>
+              <li><time>2024</time><div><h3>Delhi → Philadelphia</h3><p>One flight and a change of field.</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Observatory -->
+    <section class="section observatory" id="observatory">
+      <div class="wrap">
+        <header class="intro">
+          <div>
+            <p class="eyebrow">Observatory</p>
+            <h2>A few live instruments.</h2>
+          </div>
           <p>Small windows into the atmosphere, because a climate portfolio should occasionally look outside itself.</p>
         </header>
 
-        <div class="instrument-grid">
-          <article class="instrument n2o-instrument">
-            <div class="instrument-head">
-              <div><span class="instrument-id">OBS / 01</span><h3>Atmospheric N₂O</h3></div>
-              <span class="live-dot"><i></i> NOAA GML</span>
-            </div>
-            <div class="n2o-readout">
-              <div><strong id="n2o-value">—</strong><span>ppb</span></div>
-              <p id="n2o-change">Loading latest globally averaged marine-surface measurement…</p>
-            </div>
-            <svg class="sparkline" id="n2o-chart" viewBox="0 0 640 180" role="img" aria-label="Atmospheric nitrous oxide trend"></svg>
-            <div class="instrument-foot"><span id="n2o-date">Latest available month</span><a href="https://gml.noaa.gov/ccgg/trends_n2o/" rel="noopener">Source ↗</a></div>
+        <div class="obs-grid">
+          <article class="instrument">
+            <div class="instrument-head"><h3>Atmospheric N₂O</h3><span>NOAA GML</span></div>
+            <p class="big-number"><span data-n2o-value>340.02</span><small> ppb</small></p>
+            <p class="muted" id="n2o-change"><span data-n2o-month>August 2026</span> · globally averaged marine surface</p>
+            <svg class="sparkline" id="n2o-chart" viewBox="0 0 600 170" role="img" aria-label="Atmospheric nitrous oxide trend"></svg>
+            <div class="instrument-foot"><span id="n2o-range">Monthly means</span><a href="https://gml.noaa.gov/ccgg/trends_n2o/" rel="noopener">Source ↗</a></div>
           </article>
 
-          <article class="instrument air-instrument">
+          <article class="instrument">
             <div class="instrument-head">
-              <div><span class="instrument-id">OBS / 02</span><h3>Two-city atmosphere</h3></div>
-              <div class="city-switch" role="group" aria-label="Choose city">
-                <button type="button" class="active" data-city="phl">PHL</button>
-                <button type="button" data-city="del">DEL</button>
+              <h3>Tonight's sky</h3>
+              <div class="switch" role="group" aria-label="Choose city">
+                <button type="button" data-sky-city="phl" aria-pressed="true">PHL</button>
+                <button type="button" data-sky-city="del" aria-pressed="false">DEL</button>
               </div>
             </div>
-            <p class="instrument-note" id="air-place">Philadelphia · current modelled surface air quality</p>
-            <dl class="air-grid" id="air-grid">
-              <div><dt>US AQI</dt><dd id="air-aqi">—</dd></div>
-              <div><dt>PM₂.₅</dt><dd><span id="air-pm25">—</span><small> μg/m³</small></dd></div>
-              <div><dt>NO₂</dt><dd><span id="air-no2">—</span><small> μg/m³</small></dd></div>
-              <div><dt>O₃</dt><dd><span id="air-o3">—</span><small> μg/m³</small></dd></div>
+            <p class="muted" id="sky-place">Philadelphia · Evening of 6 Dec 2026</p>
+            <dl class="sky-rows" id="sky-rows">
+              <div><dt>Sunset</dt><dd>16:35</dd></div>
+              <div><dt>Saturn</dt><dd>High in the south-west at 9 pm, sets 01:35</dd></div>
+              <div><dt>Moon</dt><dd>Waning crescent, 4% lit, rises 06:04</dd></div>
             </dl>
-            <div class="air-line" aria-hidden="true"><span id="air-line-fill"></span></div>
+            <p class="muted foot-note" id="sky-upcoming">New moon on 8 Dec</p>
+          </article>
+
+          <article class="instrument">
+            <div class="instrument-head">
+              <h3>Two-city atmosphere</h3>
+              <div class="switch" role="group" aria-label="Choose city">
+                <button type="button" data-city="phl" aria-pressed="true">PHL</button>
+                <button type="button" data-city="del" aria-pressed="false">DEL</button>
+              </div>
+            </div>
+            <p class="muted" id="air-place">Philadelphia · current modelled surface air quality</p>
+            <dl class="air-grid">
+              <div><dt>US AQI</dt><dd id="air-aqi">—</dd></div>
+              <div><dt>PM₂.₅ μg/m³</dt><dd id="air-pm25">—</dd></div>
+              <div><dt>NO₂ μg/m³</dt><dd id="air-no2">—</dd></div>
+              <div><dt>O₃ μg/m³</dt><dd id="air-o3">—</dd></div>
+            </dl>
             <div class="instrument-foot"><span id="air-time">Open-Meteo / CAMS</span><a href="https://open-meteo.com/en/docs/air-quality-api" rel="noopener">Method ↗</a></div>
           </article>
 
-          <article class="instrument climate-instrument">
-            <div class="instrument-head">
-              <div><span class="instrument-id">OBS / 03</span><h3>Climate where you are</h3></div>
-              <span class="model-tag">CMIP6</span>
+          <article class="instrument">
+            <div class="instrument-head"><h3>Climate where you are</h3><span>CMIP6</span></div>
+            <div id="climate-empty">
+              <p class="climate-prompt">Compare modelled annual mean temperature at one grid cell across two decades.</p>
+              <div class="climate-actions">
+                <button class="btn btn-ghost" id="use-location" type="button">Use my location</button>
+                <span class="muted"><button class="link-button" type="button" data-climate-preset="phl">Philadelphia</button> / <button class="link-button" type="button" data-climate-preset="del">New Delhi</button></span>
+              </div>
             </div>
-            <div class="climate-empty" id="climate-empty">
-              <p>Compare modelled annual mean temperature at one grid cell across two decades.</p>
-              <button class="outline-button" id="use-location" type="button">Use my location</button>
-              <div class="preset-row"><button type="button" data-climate-preset="phl">Philadelphia</button><span>/</span><button type="button" data-climate-preset="del">New Delhi</button></div>
-            </div>
-            <div class="climate-result" id="climate-result" hidden>
-              <div class="climate-coord" id="climate-coord">—</div>
+            <div id="climate-result" hidden>
+              <p class="muted" id="climate-coord">—</p>
               <div class="climate-compare">
                 <div><span>1991—2000</span><strong id="climate-base">—</strong><small>°C</small></div>
-                <div class="climate-arrow">→</div>
+                <div class="climate-arrow" aria-hidden="true">→</div>
                 <div><span>2040—2049</span><strong id="climate-future">—</strong><small>°C</small></div>
               </div>
               <p class="climate-delta" id="climate-delta">—</p>
             </div>
-            <p class="climate-caveat" id="climate-status">EC-Earth3P-HR, statistically downscaled by Open-Meteo. An exploratory climate projection, not a weather forecast.</p>
+            <p class="muted foot-note" id="climate-status">EC-Earth3P-HR, statistically downscaled by Open-Meteo. An exploratory climate projection, not a weather forecast.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-shell" id="notes" data-section="notes">
-      <header class="section-intro compact">
-        <p class="section-number">04 / Notes</p>
-        <h2>Writing beyond the memo.</h2>
-        <p>Essays on climate policy, energy and food security at <a href="https://haevyre.com" rel="noopener">haevyre.com</a>.</p>
-      </header>
-      <article class="latest-note" id="latest-note">
-        <div class="latest-kicker">Latest essay</div>
-        <div class="latest-body">
-          <a id="latest-link" href="https://haevyre.com" rel="noopener">Visit haevyre.com</a>
-          <p id="latest-date">Independent writing and visual essays</p>
+    <!-- Writing -->
+    <section class="section" id="notes">
+      <div class="wrap">
+        <header class="intro">
+          <div>
+            <p class="eyebrow">Writing</p>
+            <h2>Writing beyond the memo.</h2>
+          </div>
+          <p>Essays on climate policy, energy and food security at <a href="https://haevyre.com" rel="noopener">haevyre.com</a>.</p>
+        </header>
+        <div class="posts" id="posts">
+          <a class="post" href="https://haevyre.com/2026/10/04/decarbonisation-is-a-dependency-swap-india-should-price-it/" rel="noopener">
+            <time>04 Oct 2026</time><span class="post-title">Decarbonisation Is a Dependency Swap. India Should Price It.</span><span class="post-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="post" href="https://haevyre.com/2026/06/14/the-anatomy-of-agri-food-shocks-visualised-wars-climate-and-food/" rel="noopener">
+            <time>14 Jun 2026</time><span class="post-title">The Anatomy of Agri-Food Shocks Visualised: Wars, Climate, and Food</span><span class="post-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
-        <span class="latest-arrow">↗</span>
-      </article>
-    </section>
-
-    <section class="section section-shell" id="elsewhere" data-section="elsewhere">
-      <header class="section-intro compact">
-        <p class="section-number">05 / Elsewhere</p>
-        <h2>Things that do not fit neatly on a CV.</h2>
-      </header>
-
-      <div class="elsewhere-grid">
-        <article>
-          <span class="elsewhere-id">Night sky</span>
-          <h3>Astronomy</h3>
-          <p>Photographs lunar eclipses, Mars, Jupiter, Saturn and the Orion Nebula. Mostly a reason to keep looking up.</p>
-        </article>
-        <article>
-          <span class="elsewhere-id">Field</span>
-          <h3>Wildlife &amp; birds</h3>
-          <p>Photography, species identification and an old habit of noticing what is moving at the edge of the frame.</p>
-        </article>
-        <article>
-          <span class="elsewhere-id">First project · age 12</span>
-          <h3>Thundertigers</h3>
-          <p>A youth-led tiger conservation campaign started with a schoolfriend: campaigning, fundraising and a first website built around an environmental question.</p>
-          <a href="https://indianexpress.com/article/india/india-others/two-school-kids-launch-website-to-save-tigers/" rel="noopener">The Indian Express ↗</a>
-        </article>
       </div>
     </section>
 
-    <section class="section section-shell contact-section" id="contact" data-section="contact">
-      <p class="section-number">06 / Contact</p>
-      <div class="contact-grid">
-        <div>
-          <h2>Say hello.</h2>
-          <p>Research, policy, maps, nitrogen, climate or an unnecessarily specific side project.</p>
+    <!-- Elsewhere -->
+    <section class="section" id="elsewhere">
+      <div class="wrap">
+        <header class="intro">
+          <div>
+            <p class="eyebrow">Elsewhere</p>
+            <h2>Things that do not fit neatly on a CV.</h2>
+          </div>
+        </header>
+
+        <div class="bento">
+          <figure class="big"><img src="images/owl.jpg" width="1400" height="1096" loading="lazy" alt="Spotted owlet resting in a tree hollow"><figcaption>Spotted owlet</figcaption></figure>
+          <figure><img src="images/jupiter-saturn.jpg" width="900" height="675" loading="lazy" alt="Jupiter with its moons beside Saturn"><figcaption>Jupiter and Saturn, great conjunction</figcaption></figure>
+          <figure><img src="images/orion.jpg" width="900" height="675" loading="lazy" alt="Orion Nebula through a small telescope"><figcaption>Orion Nebula</figcaption></figure>
+          <figure><img src="images/lunar-eclipse.jpg" width="800" height="1121" loading="lazy" alt="Red Moon during a total lunar eclipse"><figcaption>Total lunar eclipse</figcaption></figure>
+          <figure><img src="images/full-moon.jpg" width="800" height="1120" loading="lazy" alt="Full Moon in deep orange"><figcaption>Full Moon</figcaption></figure>
         </div>
-        <div class="contact-links">
-          <a href="mailto:shubham@alumni.upenn.edu"><span>Email</span><strong>shubham@alumni.upenn.edu</strong><i>↗</i></a>
-          <a href="https://www.linkedin.com/in/shubhamlove/" rel="me noopener"><span>LinkedIn</span><strong>linkedin.com/in/shubhamlove</strong><i>↗</i></a>
+
+        <div class="grid-3 elsewhere">
+          <article>
+            <p class="card-type">Night sky</p>
+            <h3>Astronomy</h3>
+            <p>Photographs lunar eclipses, Mars, Jupiter, Saturn and the Orion Nebula. Mostly a reason to keep looking up.</p>
+          </article>
+          <article>
+            <p class="card-type">Field</p>
+            <h3>Wildlife &amp; birds</h3>
+            <p>Photography, species identification and an old habit of noticing what is moving at the edge of the frame.</p>
+          </article>
+          <article>
+            <p class="card-type">First project · Age 12</p>
+            <h3>Thundertigers</h3>
+            <p>A youth-led tiger conservation campaign started with a schoolfriend: campaigning, fundraising and a first website built around an environmental question.</p>
+            <a class="text-link" href="https://indianexpress.com/article/india/india-others/two-school-kids-launch-website-to-save-tigers/" rel="noopener">The Indian Express ↗</a>
+          </article>
         </div>
       </div>
-      <footer>
-        <span>© <span id="year">2026</span> Shubham Love</span>
-      </footer>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <div class="grid-2 contact-grid">
+          <div>
+            <h2>Say hello.</h2>
+            <p>Research, policy, maps, nitrogen, climate or an unnecessarily specific side project.</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:shubham@alumni.upenn.edu"><span>Email</span><strong>shubham@alumni.upenn.edu ↗</strong></a>
+            <a href="https://www.linkedin.com/in/shubhamlove/" rel="me noopener"><span>LinkedIn</span><strong>linkedin.com/in/shubhamlove ↗</strong></a>
+          </div>
+        </div>
+        <footer class="site-footer">© <span id="year">2026</span> Shubham Love</footer>
+      </div>
     </section>
   </main>
 
