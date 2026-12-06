@@ -1,4 +1,4 @@
-import { initClimate } from "./climate.js";
+import { initClimate } from "./climate.js?v=20261206b";
 
 initClimate();
 
