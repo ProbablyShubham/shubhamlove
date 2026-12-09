@@ -1,10 +1,10 @@
 {
   "source": "cranlogs (RStudio CRAN mirror)",
-  "through": "2026-12-07",
+  "through": "2026-12-08",
   "packages": {
-    "NUETON": 8213,
-    "PlateVision": 4610
+    "NUETON": 8222,
+    "PlateVision": 4615
   },
-  "total": 12823,
-  "fetched": "2026-12-08T19:29:58+00:00"
+  "total": 12837,
+  "fetched": "2026-12-09T22:24:18+00:00"
 }
