@@ -1,8 +1,8 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2026-12-10",
-    "date_label": "Evening of 10 Dec 2026",
+    "date": "2026-12-11",
+    "date_label": "Evening of 11 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -10,28 +10,28 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 22:29 in the east"
+        "v": "Rises 22:27 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 21:50 in the east"
+        "v": "Rises 21:46 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 01:19"
+        "v": "High in the south-west at 9 pm, sets 01:15"
       },
       {
         "k": "Moon",
-        "v": "Waxing crescent, 4% lit, rises 09:29"
+        "v": "Waxing crescent, 8% lit, rises 10:04"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 01:19. Moon 4% lit (waxing crescent).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 01:15. Moon 8% lit (waxing crescent).",
     "upcoming": "Full moon on 23 Dec"
   },
   "del": {
     "name": "New Delhi",
-    "date": "2026-12-11",
-    "date_label": "Evening of 11 Dec 2026",
+    "date": "2026-12-12",
+    "date_label": "Evening of 12 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -39,24 +39,24 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 23:03 in the east"
+        "v": "Rises 23:01 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 22:25 in the east"
+        "v": "Rises 22:21 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 01:36"
+        "v": "High in the south-west at 9 pm, sets 01:32"
       },
       {
         "k": "Moon",
-        "v": "Waxing crescent, 6% lit, rises 09:39"
+        "v": "Waxing crescent, 11% lit, rises 10:15"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 01:36. Moon 6% lit (waxing crescent).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 01:32. Moon 11% lit (waxing crescent).",
     "upcoming": "Full moon on 24 Dec"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2026-12-11T00:07:09+00:00"
+  "fetched": "2026-12-12T00:28:20+00:00"
 }
