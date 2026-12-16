@@ -1,8 +1,8 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2026-12-14",
-    "date_label": "Evening of 14 Dec 2026",
+    "date": "2026-12-15",
+    "date_label": "Evening of 15 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -10,28 +10,28 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 22:19 in the east"
+        "v": "Rises 22:17 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 21:34 in the east"
+        "v": "Rises 21:30 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 01:03"
+        "v": "High in the south-west at 9 pm, sets 01:00"
       },
       {
         "k": "Moon",
-        "v": "Waxing crescent, 29% lit, in the south-west at 9 pm"
+        "v": "Waxing crescent, 39% lit, in the south-west at 9 pm"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 01:03. Moon 29% lit (waxing crescent).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 01:00. Moon 39% lit (waxing crescent).",
     "upcoming": "Full moon on 23 Dec"
   },
   "del": {
     "name": "New Delhi",
-    "date": "2026-12-15",
-    "date_label": "Evening of 15 Dec 2026",
+    "date": "2026-12-16",
+    "date_label": "Evening of 16 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -39,24 +39,24 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 22:53 in the east"
+        "v": "Rises 22:50 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 22:09 in the east"
+        "v": "Rises 22:05 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 01:20"
+        "v": "High in the south-west at 9 pm, sets 01:16"
       },
       {
         "k": "Moon",
-        "v": "Waxing crescent, 35% lit, in the south-west at 9 pm"
+        "v": "Waxing crescent, 44% lit, in the south-west at 9 pm"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 01:20. Moon 35% lit (waxing crescent).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 01:16. Moon 44% lit (waxing crescent).",
     "upcoming": "Full moon on 24 Dec"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2026-12-15T03:34:38+00:00"
+  "fetched": "2026-12-16T02:55:43+00:00"
 }
