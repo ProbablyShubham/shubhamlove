@@ -1,8 +1,8 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2026-12-15",
-    "date_label": "Evening of 15 Dec 2026",
+    "date": "2026-12-16",
+    "date_label": "Evening of 16 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -10,22 +10,22 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 22:17 in the east"
+        "v": "Rises 22:14 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 21:30 in the east"
+        "v": "Rises 21:26 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 01:00"
+        "v": "High in the south-west at 9 pm, sets 00:56"
       },
       {
         "k": "Moon",
-        "v": "Waxing crescent, 39% lit, in the south-west at 9 pm"
+        "v": "First quarter, 49% lit, in the south-west at 9 pm"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 01:00. Moon 39% lit (waxing crescent).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 00:56. Moon 49% lit (first quarter).",
     "upcoming": "Full moon on 23 Dec"
   },
   "del": {
@@ -58,5 +58,5 @@
     "upcoming": "Full moon on 24 Dec"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2026-12-16T02:55:43+00:00"
+  "fetched": "2026-12-16T17:56:32+00:00"
 }
