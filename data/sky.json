@@ -1,8 +1,8 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2026-12-18",
-    "date_label": "Evening of 18 Dec 2026",
+    "date": "2026-12-19",
+    "date_label": "Evening of 19 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -10,28 +10,28 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 22:09 in the east"
+        "v": "Rises 22:06 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 21:18 in the east"
+        "v": "Rises 21:14 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 00:48"
+        "v": "Low in the south-west at 9 pm, sets 00:44"
       },
       {
         "k": "Moon",
-        "v": "Waxing gibbous, 69% lit, in the south-west at 9 pm"
+        "v": "Waxing gibbous, 79% lit, in the south-west at 9 pm"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 00:48. Moon 69% lit (waxing gibbous).",
+    "summary": "Saturn low in the south-west at 9 pm, sets 00:44. Moon 79% lit (waxing gibbous).",
     "upcoming": "Full moon on 23 Dec"
   },
   "del": {
     "name": "New Delhi",
-    "date": "2026-12-18",
-    "date_label": "Evening of 18 Dec 2026",
+    "date": "2026-12-19",
+    "date_label": "Evening of 19 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -39,24 +39,24 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 22:44 in the east"
+        "v": "Rises 22:41 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 21:57 in the east"
+        "v": "Rises 21:53 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 01:09"
+        "v": "High in the south-west at 9 pm, sets 01:05"
       },
       {
         "k": "Moon",
-        "v": "Waxing gibbous, 65% lit, in the south-west at 9 pm"
+        "v": "Waxing gibbous, 75% lit, in the south-west at 9 pm"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 01:09. Moon 65% lit (waxing gibbous).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 01:05. Moon 75% lit (waxing gibbous).",
     "upcoming": "Full moon on 24 Dec"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2026-12-18T13:49:40+00:00"
+  "fetched": "2026-12-19T13:13:04+00:00"
 }
