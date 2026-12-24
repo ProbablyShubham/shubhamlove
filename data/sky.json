@@ -1,62 +1,62 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2026-12-23",
-    "date_label": "Evening of 23 Dec 2026",
+    "date": "2026-12-24",
+    "date_label": "Evening of 24 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
-        "v": "16:39"
+        "v": "16:40"
       },
       {
         "k": "Mars",
-        "v": "Rises 21:54 in the east"
+        "v": "Rises 21:51 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 20:58 in the east"
+        "v": "Rises 20:54 in the east"
       },
       {
         "k": "Saturn",
-        "v": "Low in the south-west at 9 pm, sets 00:29"
+        "v": "Low in the south-west at 9 pm, sets 00:25"
       },
       {
         "k": "Moon",
-        "v": "Full moon, 100% lit, in the east at 9 pm"
+        "v": "Full moon, 98% lit, in the east at 9 pm"
       }
     ],
-    "summary": "Saturn low in the south-west at 9 pm, sets 00:29. Moon 100% lit (full moon).",
-    "upcoming": "Full moon on 23 Dec"
+    "summary": "Saturn low in the south-west at 9 pm, sets 00:25. Moon 98% lit (full moon).",
+    "upcoming": "New moon on 7 Jan"
   },
   "del": {
     "name": "New Delhi",
-    "date": "2026-12-23",
-    "date_label": "Evening of 23 Dec 2026",
+    "date": "2026-12-24",
+    "date_label": "Evening of 24 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
-        "v": "17:29"
+        "v": "17:30"
       },
       {
         "k": "Mars",
-        "v": "Rises 22:30 in the east"
+        "v": "Rises 22:27 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 21:37 in the east"
+        "v": "Rises 21:33 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 00:49"
+        "v": "High in the south-west at 9 pm, sets 00:46"
       },
       {
         "k": "Moon",
-        "v": "Full moon, 100% lit, in the east at 9 pm"
+        "v": "Full moon, 99% lit, in the east at 9 pm"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 00:49. Moon 100% lit (full moon).",
-    "upcoming": "Full moon on 24 Dec"
+    "summary": "Saturn high in the south-west at 9 pm, sets 00:46. Moon 99% lit (full moon).",
+    "upcoming": "New moon on 8 Jan"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2026-12-23T14:51:48+00:00"
+  "fetched": "2026-12-24T14:49:32+00:00"
 }
