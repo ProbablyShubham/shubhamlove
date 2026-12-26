@@ -1,8 +1,8 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2026-12-25",
-    "date_label": "Evening of 25 Dec 2026",
+    "date": "2026-12-26",
+    "date_label": "Evening of 26 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -10,53 +10,53 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 21:48 in the east"
+        "v": "Rises 21:45 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 20:50 in the east"
+        "v": "Rises 20:45 in the east"
       },
       {
         "k": "Saturn",
-        "v": "Low in the south-west at 9 pm, sets 00:21"
+        "v": "Low in the south-west at 9 pm, sets 00:17"
       },
       {
         "k": "Moon",
-        "v": "Waning gibbous, 94% lit, in the east at 9 pm"
+        "v": "Waning gibbous, 87% lit, in the east at 9 pm"
       }
     ],
-    "summary": "Saturn low in the south-west at 9 pm, sets 00:21. Moon 94% lit (waning gibbous).",
+    "summary": "Saturn low in the south-west at 9 pm, sets 00:17. Moon 87% lit (waning gibbous).",
     "upcoming": "New moon on 7 Jan"
   },
   "del": {
     "name": "New Delhi",
-    "date": "2026-12-25",
-    "date_label": "Evening of 25 Dec 2026",
+    "date": "2026-12-26",
+    "date_label": "Evening of 26 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
-        "v": "17:30"
+        "v": "17:31"
       },
       {
         "k": "Mars",
-        "v": "Rises 22:24 in the east"
+        "v": "Rises 22:20 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 21:28 in the east"
+        "v": "Rises 21:24 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 00:42"
+        "v": "High in the south-west at 9 pm, sets 00:38"
       },
       {
         "k": "Moon",
-        "v": "Waning gibbous, 96% lit, in the east at 9 pm"
+        "v": "Waning gibbous, 90% lit, in the east at 9 pm"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 00:42. Moon 96% lit (waning gibbous).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 00:38. Moon 90% lit (waning gibbous).",
     "upcoming": "New moon on 8 Jan"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2026-12-25T14:45:18+00:00"
+  "fetched": "2026-12-26T14:08:45+00:00"
 }
