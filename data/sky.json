@@ -1,8 +1,8 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2026-12-28",
-    "date_label": "Evening of 28 Dec 2026",
+    "date": "2026-12-29",
+    "date_label": "Evening of 29 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -10,53 +10,53 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 21:39 in the east"
+        "v": "Rises 21:35 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 20:37 in the east"
+        "v": "Rises 20:33 in the east"
       },
       {
         "k": "Saturn",
-        "v": "Low in the south-west at 9 pm, sets 00:10"
+        "v": "Low in the south-west at 9 pm, sets 00:06"
       },
       {
         "k": "Moon",
-        "v": "Waning gibbous, 68% lit, rises 22:29"
+        "v": "Waning gibbous, 58% lit, rises 23:37"
       }
     ],
-    "summary": "Saturn low in the south-west at 9 pm, sets 00:10. Moon 68% lit (waning gibbous).",
+    "summary": "Saturn low in the south-west at 9 pm, sets 00:06. Moon 58% lit (waning gibbous).",
     "upcoming": "New moon on 7 Jan"
   },
   "del": {
     "name": "New Delhi",
-    "date": "2026-12-28",
-    "date_label": "Evening of 28 Dec 2026",
+    "date": "2026-12-29",
+    "date_label": "Evening of 29 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
-        "v": "17:32"
+        "v": "17:33"
       },
       {
         "k": "Mars",
-        "v": "Rises 22:14 in the east"
+        "v": "Rises 22:11 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 21:16 in the east"
+        "v": "Rises 21:12 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 00:30"
+        "v": "High in the south-west at 9 pm, sets 00:27"
       },
       {
         "k": "Moon",
-        "v": "Waning gibbous, 73% lit, rises 22:27"
+        "v": "Waning gibbous, 62% lit, rises 23:28"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 00:30. Moon 73% lit (waning gibbous).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 00:27. Moon 62% lit (waning gibbous).",
     "upcoming": "New moon on 8 Jan"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2026-12-28T17:44:45+00:00"
+  "fetched": "2026-12-29T15:45:23+00:00"
 }
