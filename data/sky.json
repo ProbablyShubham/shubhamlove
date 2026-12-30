@@ -1,37 +1,37 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2026-12-29",
-    "date_label": "Evening of 29 Dec 2026",
+    "date": "2026-12-30",
+    "date_label": "Evening of 30 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
-        "v": "16:43"
+        "v": "16:44"
       },
       {
         "k": "Mars",
-        "v": "Rises 21:35 in the east"
+        "v": "Rises 21:32 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 20:33 in the east"
+        "v": "Rises 20:29 in the east"
       },
       {
         "k": "Saturn",
-        "v": "Low in the south-west at 9 pm, sets 00:06"
+        "v": "Low in the south-west at 9 pm, sets 00:02"
       },
       {
         "k": "Moon",
-        "v": "Waning gibbous, 58% lit, rises 23:37"
+        "v": "Last quarter, 47% lit, rises 00:43"
       }
     ],
-    "summary": "Saturn low in the south-west at 9 pm, sets 00:06. Moon 58% lit (waning gibbous).",
+    "summary": "Saturn low in the south-west at 9 pm, sets 00:02. Moon 47% lit (last quarter).",
     "upcoming": "New moon on 7 Jan"
   },
   "del": {
     "name": "New Delhi",
-    "date": "2026-12-29",
-    "date_label": "Evening of 29 Dec 2026",
+    "date": "2026-12-30",
+    "date_label": "Evening of 30 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
@@ -39,24 +39,24 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 22:11 in the east"
+        "v": "Rises 22:07 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 21:12 in the east"
+        "v": "Rises 21:08 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 00:27"
+        "v": "High in the south-west at 9 pm, sets 00:23"
       },
       {
         "k": "Moon",
-        "v": "Waning gibbous, 62% lit, rises 23:28"
+        "v": "Last quarter, 52% lit, rises 00:27"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 00:27. Moon 62% lit (waning gibbous).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 00:23. Moon 52% lit (last quarter).",
     "upcoming": "New moon on 8 Jan"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2026-12-29T15:45:23+00:00"
+  "fetched": "2026-12-30T15:04:38+00:00"
 }
