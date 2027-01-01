@@ -1,62 +1,62 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2026-12-06",
-    "date_label": "Evening of 6 Dec 2026",
+    "date": "2026-12-31",
+    "date_label": "Evening of 31 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
-        "v": "16:35"
+        "v": "16:45"
       },
       {
         "k": "Mars",
-        "v": "Rises 22:39 in the east"
+        "v": "Rises 21:29 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 22:06 in the east"
+        "v": "Rises 20:24 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 01:35"
+        "v": "Low in the south-west at 9 pm, sets 23:59"
       },
       {
         "k": "Moon",
-        "v": "Waning crescent, 4% lit, rises 06:04"
+        "v": "Waning crescent, 37% lit, rises 01:49"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 01:35. Moon 4% lit (waning crescent).",
-    "upcoming": "New moon on 8 Dec"
+    "summary": "Saturn low in the south-west at 9 pm, sets 23:59. Moon 37% lit (waning crescent).",
+    "upcoming": "New moon on 7 Jan"
   },
   "del": {
     "name": "New Delhi",
-    "date": "2026-12-06",
-    "date_label": "Evening of 6 Dec 2026",
+    "date": "2026-12-31",
+    "date_label": "Evening of 31 Dec 2026",
     "rows": [
       {
         "k": "Sunset",
-        "v": "17:24"
+        "v": "17:34"
       },
       {
         "k": "Mars",
-        "v": "Rises 23:16 in the east"
+        "v": "Rises 22:04 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 22:44 in the east"
+        "v": "Rises 21:03 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 01:56"
+        "v": "High in the south-west at 9 pm, sets 00:19"
       },
       {
         "k": "Moon",
-        "v": "Waning crescent, 5% lit, rises 05:26"
+        "v": "Waning crescent, 41% lit, rises 01:25"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 01:56. Moon 5% lit (waning crescent).",
-    "upcoming": "New moon on 9 Dec"
+    "summary": "Saturn high in the south-west at 9 pm, sets 00:19. Moon 41% lit (waning crescent).",
+    "upcoming": "New moon on 8 Jan"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2026-12-06T18:11:39+00:00"
+  "fetched": "2026-12-31T15:16:10+00:00"
 }
