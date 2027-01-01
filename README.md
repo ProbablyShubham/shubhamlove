@@ -4,29 +4,28 @@ A single-page static portfolio hosted on GitHub Pages.
 
 ## Structure
 
-- `index.html` — semantic page content and SEO metadata
-- `css/site.css` — layout, typography, responsive design, and visual system
-- `js/climate.js` — live N2O, air-quality, and climate-model interactions
-- `js/main.js` — navigation, India VCM live map, writing list, CRAN count, tonight's sky, and the hidden surname easter egg
-- `images/` — portrait and photography (resized for the web)
-- `data/n2o.json` — cached NOAA Global Monitoring Laboratory N2O data
-- `data/latest-post.json` — cached latest three posts from haevyre.com
-- `data/cran.json` — total CRAN downloads for NUETON and PlateVision
-- `data/sky.json` — tonight's sky over Philadelphia and New Delhi
-- `scripts/update_data.py` — server-side data refresh used by GitHub Actions
-- `.github/workflows/main.yml` — scheduled data refresh workflow (installs `ephem`)
+- `index.html`: page content and SEO metadata
+- `css/site.css`: layout and typography
+- `js/scenes.js`: what each scene is made of (blocks, colours, and the data behind them)
+- `js/stage.js`: draws the blocks and moves them between scenes
+- `js/main.js`: loads the live values from `data/`
+- `fonts/`: Anek Latin, self-hosted (SIL Open Font License)
+- `images/`: portrait and Moon photograph
+- `data/`: cached N2O, CRAN, essay, and sky data, refreshed by GitHub Actions
+- `scripts/update_data.py`: the data refresh
+- `.github/workflows/main.yml`: runs the refresh daily (installs `ephem`)
 
 No framework or build step is required. GitHub Pages can serve the repository root directly.
 
-## Interface notes
+## How the page works
 
-Two typefaces carry the page: Newsreader for headings and Inter for everything else. IBM Plex Mono is used only for live numbers. The layout collapses to one column at 760px, and the sticky header becomes static on phones so it never covers content.
+One set of blocks rearranges into a new drawing for each section. The blue block (block 0 in every scene) is Shubham. All text is real HTML, so the page reads in full for search engines and without JavaScript. People who ask their device for reduced motion get still drawings.
 
-The hero has a **Today's readings** panel (N₂O, tonight's sky over Philadelphia, latest essay). All values have static fallbacks in the HTML, so the page is complete without JavaScript and for search engines.
+To edit wording, change `index.html`. To edit a drawing, colour, or label, change that scene in `js/scenes.js`. After changing a CSS or JS file, raise the `?v=` number in `index.html` so browsers fetch the new one.
 
-The India VCM Explorer card embeds indiavcm.com in an iframe that is only created when a visitor presses **Show live map**. On touch screens a "Tap to use the map" layer sits over it, so swiping still scrolls the page.
+The map in the `work` scene is a fixed snapshot of indiavcm.com (December 2026 edition). Its country outline follows the boundary file used there.
 
-The only hidden easter egg is the surname in the hero: it looks like ordinary text, but clicking it draws a small heart.
+Easter egg: clicking the surname in the opening turns the farm into a heart.
 
 ## Live data
 
@@ -39,21 +38,13 @@ DOI: `10.15138/P8XG-AA10`
 
 ### Tonight's sky
 
+Not shown on the current page. The file is still refreshed, so it can be brought back.
+
 `scripts/update_data.py` computes sunset, visible planets, and the Moon's phase for the evening in Philadelphia and New Delhi with PyEphem (no API key, no download). The Action runs at 07:17 UTC, which is early morning in Philadelphia and afternoon in New Delhi, so both cities show the coming evening.
 
 ### CRAN downloads
 
 Total downloads for NUETON and PlateVision come from the cranlogs API (RStudio CRAN mirror, no key).
-
-### Two-city atmosphere
-
-Philadelphia and New Delhi surface air-quality values are requested directly from the Open-Meteo Air Quality API when the page loads. No key is required.
-
-### Climate where you are
-
-This feature only requests browser geolocation after a visitor clicks **Use my location**. Coordinates are sent directly from the browser to Open-Meteo's Climate API and are not stored by this site. The comparison uses the `EC_Earth3P_HR` model for annual mean temperature in 1991–2000 versus 2040–2049. Results are cached locally in the visitor's browser for 30 days.
-
-It is an exploratory climate projection, not a weather forecast.
 
 ## Deploying
 
