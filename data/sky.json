@@ -1,37 +1,37 @@
 {
   "phl": {
     "name": "Philadelphia",
-    "date": "2027-01-01",
-    "date_label": "Evening of 1 Jan 2027",
+    "date": "2027-01-02",
+    "date_label": "Evening of 2 Jan 2027",
     "rows": [
       {
         "k": "Sunset",
-        "v": "16:46"
+        "v": "16:47"
       },
       {
         "k": "Mars",
-        "v": "Rises 21:25 in the east"
+        "v": "Rises 21:22 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 20:20 in the east"
+        "v": "Rises 20:16 in the east"
       },
       {
         "k": "Saturn",
-        "v": "Low in the south-west at 9 pm, sets 23:55"
+        "v": "Low in the south-west at 9 pm, sets 23:51"
       },
       {
         "k": "Moon",
-        "v": "Waning crescent, 28% lit, rises 02:53"
+        "v": "Waning crescent, 19% lit, rises 03:57"
       }
     ],
-    "summary": "Saturn low in the south-west at 9 pm, sets 23:55. Moon 28% lit (waning crescent).",
+    "summary": "Saturn low in the south-west at 9 pm, sets 23:51. Moon 19% lit (waning crescent).",
     "upcoming": "New moon on 7 Jan"
   },
   "del": {
     "name": "New Delhi",
-    "date": "2027-01-01",
-    "date_label": "Evening of 1 Jan 2027",
+    "date": "2027-01-02",
+    "date_label": "Evening of 2 Jan 2027",
     "rows": [
       {
         "k": "Sunset",
@@ -39,24 +39,24 @@
       },
       {
         "k": "Mars",
-        "v": "Rises 22:01 in the east"
+        "v": "Rises 21:57 in the east"
       },
       {
         "k": "Jupiter",
-        "v": "Rises 20:59 in the east"
+        "v": "Rises 20:55 in the east"
       },
       {
         "k": "Saturn",
-        "v": "High in the south-west at 9 pm, sets 00:15"
+        "v": "High in the south-west at 9 pm, sets 00:12"
       },
       {
         "k": "Moon",
-        "v": "Waning crescent, 32% lit, rises 02:23"
+        "v": "Waning crescent, 23% lit, rises 03:21"
       }
     ],
-    "summary": "Saturn high in the south-west at 9 pm, sets 00:15. Moon 32% lit (waning crescent).",
+    "summary": "Saturn high in the south-west at 9 pm, sets 00:12. Moon 23% lit (waning crescent).",
     "upcoming": "New moon on 8 Jan"
   },
   "source": "Computed with PyEphem",
-  "fetched": "2027-01-01T15:49:03+00:00"
+  "fetched": "2027-01-02T14:27:24+00:00"
 }
